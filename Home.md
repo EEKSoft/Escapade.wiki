@@ -7,4 +7,4 @@ The project is extremely ambitious given our team's experience and only one of u
 Technologies that will be used are mainly C# and the Unity game engine. Eaven is working on a procedural generation algorithm that will be used to construct the "winning" maze path every time the player starts an instance of the game. Its worth noting that a death will not result in a new level being instantiated, instead the player will get to try again under the same circumstances. The winning condition of the level will be an exit guarded by a locked door. The key to the locked door will be hidden somewhere within the maze and the player must go out of their way to find the key before trying to beat the level. All gameplay elements and design are subject to change due to the project being early in development. Everyone on team EEKSoft is eager to implement these designs and present to the class!
 
 Kyle Toomey
-Team Lead 
+(Team Lead) 
