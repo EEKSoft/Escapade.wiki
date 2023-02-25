@@ -29,3 +29,9 @@ Team created user stories to track and materialize the project scope.
 Duration: 1 hour and 40 minutes
 
 Team met to work on Class diagram and discuss methods for the project.
+
+**Feb 24, 2023**
+
+Duration: 1 hour 20 minutes
+
+Team finished UML for class and competent diagrams.
