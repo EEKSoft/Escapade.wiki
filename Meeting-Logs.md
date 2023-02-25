@@ -18,3 +18,8 @@ Team discussed which version of Unity we were all going to use.
 
 Absent: Emma
 
+**Feb 19, 2023**
+
+Duration: 1 hour 15 minutes
+
+Team created user stories to track and materialize the project scope.
