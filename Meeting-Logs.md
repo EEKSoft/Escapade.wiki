@@ -23,3 +23,9 @@ Absent: Emma
 Duration: 1 hour 15 minutes
 
 Team created user stories to track and materialize the project scope.
+
+**Feb 23, 2023**
+
+Duration: 1 hour and 40 minutes
+
+Team met to work on Class diagram and discuss methods for the project.
