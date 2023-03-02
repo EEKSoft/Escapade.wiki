@@ -35,3 +35,11 @@ Team met to work on Class diagram and discuss methods for the project.
 Duration: 1 hour 20 minutes
 
 Team finished UML for class and competent diagrams.
+
+**March 2, 2023**
+
+Duration: 1 hour
+
+Troubleshooted git environment as well as add some functionality to the movement state. Comments were also added in other code blocks.
+
+Absent: Emma
