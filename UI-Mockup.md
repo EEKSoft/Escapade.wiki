@@ -1,1 +1,1 @@
-[Untitled_GameUI.pdf](https://github.com/EEKSoft/Untitled_Game/files/10887227/Untitled_GameUI.pdf)
+![Untitled_GameUI](https://user-images.githubusercontent.com/123850256/222869354-3fb7df0d-ccdf-4a51-82b3-f97de2274bb8.jpg)
