@@ -43,3 +43,9 @@ Duration: 1 hour
 Troubleshooted git environment as well as add some functionality to the movement state. Comments were also added in other code blocks.
 
 Absent: Emma
+
+**March 14, 2023**
+
+Duration: 40 minutes
+
+Regular class meeting, we showed our progress as well as discussed goals for the end of coding phase 1.
