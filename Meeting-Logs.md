@@ -49,3 +49,9 @@ Absent: Emma
 Duration: 40 minutes
 
 Regular class meeting, we showed our progress as well as discussed goals for the end of coding phase 1.
+
+**March 16, 2023**
+
+Duration: 40 minutes
+
+Programmed key object as well as its random placement on the map.
