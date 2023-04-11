@@ -55,3 +55,9 @@ Regular class meeting, we showed our progress as well as discussed goals for the
 Duration: 40 minutes
 
 Programmed key object as well as its random placement on the map.
+
+**April 11, 2023**
+
+Duration: 30 minutes
+
+Discussed the end of coding phase II as well as modified generation algorithm and player movement speed.
